@@ -208,4 +208,10 @@
 		
         </plugins>
     </build>
+	<distributionManagement>
+    <repository>
+        <id>nexus-releases</id>
+        <url>http://13.201.50.152:32775:8081/repository/maven-releases/</url>
+    </repository>
+</distributionManagement>
 </project>
